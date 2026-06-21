@@ -1,0 +1,130 @@
+---
+layout: default
+---
+
+<section class="heroOS heroOS--full" id="top">
+  <div class="wrap heroOS__in">
+    <div class="heroOS__bg" aria-hidden="true">
+      <div class="gridVeil"></div>
+      <div class="wash w1"></div>
+      <div class="wash w2"></div>
+    </div>
+
+    <div class="heroOS__content">
+      <p class="eyebrow">Independent publishing infrastructure</p>
+
+      <h1 class="heroOS__h1">A studio that builds durable digital properties.</h1>
+
+      <p class="heroOS__sub">
+        Brandon Himpfen Media is a network of focused platforms. Each property serves a distinct audience.
+        Shared standards keep the ecosystem coherent so the work compounds over time.
+      </p>
+
+      <div class="heroOS__cta">
+        <a class="btn btn--primary" href="#properties">
+          Explore the network <span class="arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="btn btn--ghost" href="{{ '/updates/' | relative_url }}">
+          Latest updates
+        </a>
+      </div>
+
+      <div class="osBar" role="navigation" aria-label="Studio operating system">
+        <button class="osChip isActive" data-filter="all" type="button">All</button>
+        <button class="osChip" data-filter="publishing" type="button">Publishing</button>
+        <button class="osChip" data-filter="research" type="button">Research</button>
+        <button class="osChip" data-filter="open-source" type="button">Open source</button>
+        <button class="osChip" data-filter="infrastructure" type="button">Infrastructure</button>
+        <button class="osChip" data-filter="systems" type="button">Systems</button>
+      </div>
+
+      <div class="routeRow" aria-label="Quick routing">
+        <a class="route" href="#properties" data-route="Studio">
+          <span class="route__dot dot--studio"></span>
+          <span class="route__label">Studio</span>
+          <span class="route__hint">Principles and essays</span>
+        </a>
+        <a class="route" href="#properties" data-route="Travel">
+          <span class="route__dot dot--travel"></span>
+          <span class="route__label">Travel</span>
+          <span class="route__hint">SoloTraveler + Brandon Travel</span>
+        </a>
+        <a class="route" href="#properties" data-route="Tech">
+          <span class="route__dot dot--tech"></span>
+          <span class="route__label">Tech</span>
+          <span class="route__hint">Bold Outlook</span>
+        </a>
+        <a class="route" href="#properties" data-route="Open source">
+          <span class="route__dot dot--oss"></span>
+          <span class="route__label">Open source</span>
+          <span class="route__hint">Awesome Lists</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" id="properties">
+  <div class="wrap">
+    <div class="sectionHead sectionHead--stack">
+      <div>
+        <h2>Digital properties</h2>
+        <p>
+          Each property is distinct. The studio layer provides shared standards, structure, and credibility signals.
+        </p>
+      </div>
+
+      <div class="propertyTools" aria-label="Property tools">
+        <label class="sr" for="propSearch">Search properties</label>
+        <input id="propSearch" class="input" type="search" placeholder="Search properties…" />
+        <button class="btn btn--ghost btn--small" id="clearFilters" type="button">Clear</button>
+      </div>
+    </div>
+
+    <div class="props props--os" id="propertyGrid">
+      {% for p in site.data.properties %}
+        {% include property-card.html p=p %}
+      {% endfor %}
+    </div>
+
+    <!--<div class="routingNote">
+      <span class="tag tag--paper">Routing</span>
+      <p>
+        This homepage is an index. The properties are the product. Updates exist to show what changed.
+      </p>
+    </div>-->
+  </div>
+</section>
+
+<section class="section section--soft" id="updates">
+  <div class="wrap">
+    <div class="sectionHead sectionHead--stack">
+      <div>
+        <h2>Updates</h2>
+        <p>Recent work across the network.</p>
+      </div>
+      <a class="btn btn--ghost btn--small" href="{{ '/updates/' | relative_url }}">View all</a>
+    </div>
+
+    <div class="updates updates--list">
+      {% assign recent_posts = site.posts | where: "show_in_updates", true | slice: 0, 6 %}
+      {% for post in recent_posts %}
+        {% include post-card.html post=post %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="newsletter" id="newsletter">
+  <div class="wrap newsletter__in">
+    <div class="newsletter__copy">
+      <h2>Get the roundup</h2>
+      <p>One email summarizing what shipped across the studio. Essays, tools, and meaningful updates.</p>
+    </div>
+
+    <form class="newsletter__form" onsubmit="return false" aria-label="Newsletter signup">
+      <input type="email" placeholder="you@example.com" required />
+      <button class="btn btn--primary" type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
