@@ -1,13 +1,13 @@
 # Brandon Himpfen Media (`brandonhimpfenmedia.com`)
 
-Editorial studio and digital publishing network under **Himpfen** (`himpfen.com`), organizing reader-facing publications, reference datasets, newsletters, and creator communities.
+Vibrant, Material-inspired editorial studio and digital publishing network under **Himpfen** (`himpfen.com`).
 
-## Structure
+## Typography & Design System
 
-- `_data/properties.yml` — Canonical directory of active media properties, categories, status tags, and direct links.
-- `_posts/` — Studio dispatches, network releases, and editorial updates.
-- `about.md` — Editorial standards, audience separation principles, and parent ecosystem context.
-- `contact.md` — Editorial inquiries, sponsorships, and syndication routing.
+- **Display & Headings:** `Plus Jakarta Sans` (geometric humanist sans-serif in the spirit of Google Sans)
+- **Body & UI:** `Inter`
+- **Labels & Domains:** `JetBrains Mono`
+- **Surface System:** Material 3 tonal elevation (`surface`, `surface-container`, `surface-container-high`) with vibrant multi-hue property accents.
 
 ## Local Development
 

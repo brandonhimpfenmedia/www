@@ -2,82 +2,82 @@
 layout: default
 ---
 
-<section class="heroOS" id="top">
-  <div class="heroOS__bg" aria-hidden="true">
-    <div class="gridVeil"></div>
-    <div class="wash w1"></div>
-    <div class="wash w2"></div>
-  </div>
+<section class="heroM3" id="top">
+  <div class="heroM3__mesh" aria-hidden="true"></div>
 
-  <div class="wrap heroOS__in">
-    <div class="heroOS__grid">
-      <div class="heroOS__content">
-        <p class="eyebrow">
-          <span class="eyebrow__dot"></span>
-          <span>Brandon Himpfen Media &middot; Editorial Division</span>
+  <div class="wrap heroM3__in">
+    <div class="heroM3__grid">
+      <div class="heroM3__content">
+        <div class="heroBadge">
+          <span class="heroBadge__dot"></span>
+          <span>Editorial Media Studio &middot; Himpfen</span>
+        </div>
+
+        <h1 class="heroM3__h1">
+          A vibrant network of <span class="gradText">publications, datasets,</span> and digital brands.
+        </h1>
+
+        <p class="heroM3__sub">
+          Brandon Himpfen Media builds and operates reader-first websites, structured travel datasets, newsletters, and practical guides—engineered for clarity, speed, and long-term usefulness.
         </p>
 
-        <h1 class="heroOS__h1">An editorial studio building <em>durable publications</em> and reference properties.</h1>
-
-        <p class="heroOS__sub">
-          Brandon Himpfen Media organizes reader-facing websites, structured travel datasets, newsletters, and practical guides. Each property serves a distinct audience with its own editorial cadence while sharing infrastructure and quality standards underneath.
-        </p>
-
-        <div class="heroOS__cta">
-          <a class="btn btn--primary" href="#properties">
-            Browse properties <span class="arrow" aria-hidden="true">&rarr;</span>
+        <div class="heroM3__cta">
+          <a class="btn btn--filled" href="#properties">
+            Explore properties <span aria-hidden="true">&rarr;</span>
           </a>
-          <a class="btn btn--ghost" href="{{ '/about/' | relative_url }}">
-            Editorial mandate
+          <a class="btn btn--tonal" href="{{ '/about/' | relative_url }}">
+            How the studio works
           </a>
         </div>
       </div>
 
-      <aside class="studioCard" aria-label="Network snapshot">
-        <div class="studioCard__top">
-          <span>NETWORK LEDGER</span>
-          <span>{{ site.data.properties | size }} ACTIVE PROPERTIES</span>
+      <aside class="m3Deck" aria-label="Studio highlights">
+        <div class="m3Deck__card card--indigo">
+          <span class="m3Deck__pill">01 &middot; Travel &amp; Aviation</span>
+          <strong>SoloTraveler.org &amp; Travel Bloggers Network</strong>
+          <p>Destination guides, creator playbooks, and structured travel datasets.</p>
         </div>
-        <div class="studioCard__metrics">
-          <div class="metric">
-            <span class="metric__val">Travel &amp; Data</span>
-            <span class="metric__lbl">Destination guides, aviation &amp; country datasets</span>
-          </div>
-          <div class="metric">
-            <span class="metric__val">Tech &amp; AI</span>
-            <span class="metric__lbl">Systems analysis, playbooks &amp; prompt libraries</span>
-          </div>
-          <div class="metric">
-            <span class="metric__val">Curated Digests</span>
-            <span class="metric__lbl">Weekly dispatches &amp; structured reference shelves</span>
-          </div>
+        <div class="m3Deck__card card--pink">
+          <span class="m3Deck__pill">02 &middot; Tech &amp; AI Workflows</span>
+          <strong>Bold Outlook, Office AI Playbook &amp; Calm Prompts</strong>
+          <p>Systems analysis, practical guides, and reusable prompt libraries.</p>
         </div>
-        <div class="studioCard__foot">
-          <span>Parent umbrella: <a href="https://himpfen.com" target="_blank" rel="noopener">himpfen.com &nearr;</a></span>
+        <div class="m3Deck__card card--amber">
+          <span class="m3Deck__pill">03 &middot; Essays &amp; Reference</span>
+          <strong>BrandonHimpfen.com, This Week In &amp; Awesome Lists</strong>
+          <p>Analytical writing, weekly digests, and curated open directories.</p>
         </div>
       </aside>
     </div>
 
-    <div class="routeRow" aria-label="Quick category routing">
+    <div class="routeRow" aria-label="Quick vertical filter">
       <button class="route" type="button" data-filter="travel">
-        <span class="route__dot dot--travel"></span>
-        <span class="route__label">Travel &amp; Datasets</span>
-        <span class="route__hint">SoloTraveler.org, Travel Bloggers Network</span>
+        <span class="route__icon icon--amber">&#9992;</span>
+        <div>
+          <span class="route__label">Travel &amp; Creator</span>
+          <span class="route__hint">Guides, datasets &amp; creator network</span>
+        </div>
       </button>
       <button class="route" type="button" data-filter="tech">
-        <span class="route__dot dot--tech"></span>
-        <span class="route__label">Tech &amp; AI Playbooks</span>
-        <span class="route__hint">Bold Outlook, Office AI Playbook, Calm Prompts</span>
+        <span class="route__icon icon--indigo">&#9889;</span>
+        <div>
+          <span class="route__label">Tech &amp; AI</span>
+          <span class="route__hint">Analysis, playbooks &amp; prompts</span>
+        </div>
       </button>
-      <button class="route" type="button" data-filter="guides">
-        <span class="route__dot dot--oss"></span>
-        <span class="route__label">Reference &amp; Lists</span>
-        <span class="route__hint">Awesome Lists, Calm Prompts</span>
+      <button class="route" type="button" data-filter="datasets">
+        <span class="route__icon icon--teal">&#9783;</span>
+        <div>
+          <span class="route__label">Datasets &amp; Lists</span>
+          <span class="route__hint">Structured reference shelves</span>
+        </div>
       </button>
       <button class="route" type="button" data-filter="digests">
-        <span class="route__dot dot--studio"></span>
-        <span class="route__label">Essays &amp; Digests</span>
-        <span class="route__hint">BrandonHimpfen.com, This Week In</span>
+        <span class="route__icon icon--rose">&#9998;</span>
+        <div>
+          <span class="route__label">Essays &amp; Digests</span>
+          <span class="route__hint">Long-form notes &amp; weekly issues</span>
+        </div>
       </button>
     </div>
   </div>
@@ -87,17 +87,17 @@ layout: default
   <div class="wrap">
     <div class="sectionHead">
       <div>
-        <p class="sectionKicker">01 / Portfolio Directory</p>
+        <p class="sectionKicker">Portfolio Directory</p>
         <h2>Digital properties</h2>
         <p>
-          Focused publications and reference libraries built for long-term utility rather than algorithmic churn.
+          Every property has a clear audience and distinct visual identity, backed by shared publishing standards.
         </p>
       </div>
 
       <div class="propertyTools" aria-label="Property filter and search">
         <label class="sr" for="propSearch">Search properties</label>
         <input id="propSearch" class="input" type="search" placeholder="Search name, domain, or topic..." />
-        <button class="btn btn--ghost btn--small" id="clearFilters" type="button">Reset</button>
+        <button class="btn btn--outlined btn--small" id="clearFilters" type="button">Reset</button>
       </div>
     </div>
 
@@ -120,36 +120,36 @@ layout: default
   </div>
 </section>
 
-<section class="section section--soft" id="standards">
+<section class="section section--tonal" id="standards">
   <div class="wrap">
     <div class="sectionHead">
       <div>
-        <p class="sectionKicker">02 / Editorial Operating Model</p>
-        <h2>Built like reference shelves, not content farms.</h2>
-        <p>Every property in the network follows four operating commitments.</p>
+        <p class="sectionKicker">Studio Operating Model</p>
+        <h2>Designed for clarity, speed, and everyday utility.</h2>
+        <p>Four principles that shape every publication and reference library in the network.</p>
       </div>
     </div>
 
     <div class="standardsGrid">
       <article class="standardCard">
-        <span class="standardCard__num">01</span>
-        <h3>Distinct audiences, clear mandates</h3>
+        <span class="standardBadge badge--indigo">01</span>
+        <h3>Distinct brands, focused mandates</h3>
         <p>A solo travel dataset and an AI workflow guide deserve separate domains, voices, and navigation—never a generic catch-all portal.</p>
       </article>
       <article class="standardCard">
-        <span class="standardCard__num">02</span>
+        <span class="standardBadge badge--rose">02</span>
         <h3>Structured utility over filler</h3>
         <p>Publications pair evergreen editorial writing with verifiable datasets, checklists, glossaries, and curated directories readers return to.</p>
       </article>
       <article class="standardCard">
-        <span class="standardCard__num">03</span>
+        <span class="standardBadge badge--amber">03</span>
         <h3>Transparent commercial boundaries</h3>
         <p>Sponsorships, affiliate relationships, and referral programs are clearly disclosed and isolated from editorial independence.</p>
       </article>
       <article class="standardCard">
-        <span class="standardCard__num">04</span>
-        <h3>Lightweight static publishing</h3>
-        <p>Fast pages, clean markup, RSS feeds, and shared infrastructure keep maintenance low so properties compound over years.</p>
+        <span class="standardBadge badge--teal">04</span>
+        <h3>Fast, lightweight web architecture</h3>
+        <p>Clean static markup, responsive typography, RSS feeds, and shared infrastructure keep properties fast on every device.</p>
       </article>
     </div>
   </div>
@@ -159,14 +159,14 @@ layout: default
   <div class="wrap">
     <div class="sectionHead">
       <div>
-        <p class="sectionKicker">03 / Dispatches</p>
+        <p class="sectionKicker">Studio Dispatches</p>
         <h2>Updates &amp; releases</h2>
         <p>Recent launches, structural changes, and notes across the media network.</p>
       </div>
-      <a class="btn btn--ghost btn--small" href="{{ '/updates/' | relative_url }}">All updates &rarr;</a>
+      <a class="btn btn--outlined btn--small" href="{{ '/updates/' | relative_url }}">All updates &rarr;</a>
     </div>
 
-    <div class="updates updates--list">
+    <div class="updates">
       {% assign recent_posts = site.posts | where: "show_in_updates", true | slice: 0, 4 %}
       {% for post in recent_posts %}
         {% include post-card.html post=post %}
@@ -178,16 +178,16 @@ layout: default
 <section class="newsletter" id="newsletter">
   <div class="wrap newsletter__in">
     <div class="newsletter__copy">
-      <p class="sectionKicker mb-1">Studio Dispatch</p>
+      <p class="sectionKicker mb-1">Dispatches &amp; Feeds</p>
       <h2>Follow new releases across the network</h2>
-      <p>Periodic notes when new datasets, guides, or publications ship—or subscribe directly via <a class="inline" href="{{ '/feed.xml' | relative_url }}">RSS</a>.</p>
+      <p>Subscribe to weekly newsletters or follow updates directly via <a class="inline" href="{{ '/feed.xml' | relative_url }}">RSS</a>.</p>
     </div>
 
     <div class="newsletter__actions">
-      <a class="btn btn--primary" href="https://brandonhimpfen.com/newsletters/" target="_blank" rel="noopener">
+      <a class="btn btn--filled" href="https://brandonhimpfen.com/newsletters/" target="_blank" rel="noopener">
         Explore newsletters &nearr;
       </a>
-      <a class="btn btn--ghost" href="{{ '/contact/' | relative_url }}">
+      <a class="btn btn--tonal" href="{{ '/contact/' | relative_url }}">
         Sponsorship &amp; media inquiries
       </a>
     </div>

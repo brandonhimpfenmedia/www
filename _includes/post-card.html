@@ -3,10 +3,10 @@
   <div class="update__top">
     <span class="date">{{ post.date | date: "%B %-d, %Y" }}</span>
     {% if post.category %}
-      <span class="tag tag--paper">{{ post.category }}</span>
+      <span class="chip chip--tonal">{{ post.category }}</span>
     {% endif %}
   </div>
   <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
   <p>{{ post.description | default: post.excerpt | strip_html | truncate: 155 }}</p>
-  <a class="inline" href="{{ post.url | relative_url }}">Read note &rarr;</a>
+  <a class="inline" href="{{ post.url | relative_url }}">Read update &rarr;</a>
 </article>

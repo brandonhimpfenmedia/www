@@ -4,7 +4,7 @@
   categories:
     - travel
     - datasets
-  tag_class: tag--sky
+  tag_class: chip--sky
   theme: prop--solo
   description: Independent travel publication, destination guides, and structured aviation and travel datasets for solo travelers.
   links:
@@ -21,7 +21,7 @@
   categories:
     - travel
     - creator
-  tag_class: tag--amber
+  tag_class: chip--amber
   theme: prop--travel
   description: Editorial analysis, industry playbooks, and community publishing for travel writers and digital creators.
   links:
@@ -36,7 +36,7 @@
   categories:
     - tech
     - digests
-  tag_class: tag--indigo
+  tag_class: chip--indigo
   theme: prop--bold
   description: Independent analysis covering technology shifts, artificial intelligence, digital infrastructure, and systems thinking.
   links:
@@ -51,7 +51,7 @@
   categories:
     - tech
     - guides
-  tag_class: tag--mint
+  tag_class: chip--mint
   theme: prop--awesome
   description: Practical AI workflows, operational playbooks, and structured implementation guides for knowledge workers.
   links:
@@ -66,7 +66,7 @@
   categories:
     - tech
     - guides
-  tag_class: tag--emerald
+  tag_class: chip--emerald
   theme: prop--calm
   description: Curated, reusable prompt templates designed for clarity, repeatable outputs, and everyday editorial or analytical tasks.
   links:
@@ -79,7 +79,7 @@
   categories:
     - essays
     - digests
-  tag_class: tag--red
+  tag_class: chip--rose
   theme: prop--studio
   description: Personal index, analytical essays, research notes, and weekly dispatches across technology, travel, and independent work.
   links:
@@ -95,7 +95,7 @@
   category: Digests
   categories:
     - digests
-  tag_class: tag--slate
+  tag_class: chip--violet
   theme: prop--digest
   description: Curated weekly editorial digests distilling signal across technology, travel, and open ecosystems without daily noise.
   links:
@@ -108,7 +108,7 @@
   categories:
     - datasets
     - guides
-  tag_class: tag--teal
+  tag_class: chip--teal
   theme: prop--awesome
   description: Structured open-source reference shelves spanning industries, programming ecosystems, AI, and country travel guides.
   links:

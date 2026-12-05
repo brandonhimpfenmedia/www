@@ -6,14 +6,14 @@
   data-categories="{{ p.categories | join: ',' | downcase | escape }}"
   data-desc="{{ p.description | escape }}">
   <div class="prop__top">
-    <span class="tag {{ p.tag_class }}">{{ p.category }}</span>
+    <span class="chip {{ p.tag_class }}">{{ p.category }}</span>
     <span class="prop__domain">{{ p.domain }}</span>
   </div>
   <h3 class="prop__name">{{ p.name }}</h3>
   <p class="prop__desc">{{ p.description }}</p>
   <div class="prop__links">
     {% for link in p.links %}
-      <a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }} &nearr;</a>
+      <a class="pillLink" href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }} &nearr;</a>
     {% endfor %}
   </div>
 </article>
