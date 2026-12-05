@@ -1,22 +1,32 @@
 ---
 layout: default
 ---
-<section class="section">
-  <div class="wrap prose">
-    <div class="postMeta">
-      <a class="inline" href="{{ '/updates/' | relative_url }}">← Updates</a>
-      <div class="postMeta__right">
-        <span class="date">{{ page.date | date: "%b %-d, %Y" }}</span>
-        {% if page.tags %}
-          <span class="dotSep">•</span>
-          <span class="tags">
-            {% for t in page.tags %}<span class="tag tag--paper">{{ t }}</span>{% endfor %}
-          </span>
-        {% endif %}
+
+<article>
+  <section class="pageHero">
+    <div class="wrap">
+      <div class="postMeta">
+        <a class="inline" href="{{ '/updates/' | relative_url }}">&larr; All updates</a>
+        <div class="postMeta__right">
+          <span class="date">{{ page.date | date: "%B %-d, %Y" }}</span>
+          {% if page.author %}
+            <span class="dotSep">&middot;</span>
+            <span class="date">{{ page.author }}</span>
+          {% endif %}
+        </div>
+      </div>
+      <h1 class="pageTitle">{{ page.title }}</h1>
+      {% if page.description %}
+        <p class="lead mb-0">{{ page.description }}</p>
+      {% endif %}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="prose">
+        {{ content }}
       </div>
     </div>
-    <h1 class="pageTitle">{{ page.title }}</h1>
-    {% if page.excerpt %}<p class="lead">{{ page.excerpt | strip_html }}</p>{% endif %}
-    {{ content }}
-  </div>
-</section>
+  </section>
+</article>

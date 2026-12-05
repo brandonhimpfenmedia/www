@@ -1,16 +1,19 @@
 {% assign p = include.p %}
 <article class="prop {{ p.theme }}"
   data-name="{{ p.name | escape }}"
-  data-tag="{{ p.tag | downcase | escape }}"
+  data-domain="{{ p.domain | escape }}"
+  data-category="{{ p.category | downcase | escape }}"
+  data-categories="{{ p.categories | join: ',' | downcase | escape }}"
   data-desc="{{ p.description | escape }}">
   <div class="prop__top">
-    <span class="tag {{ p.tag_class }}">{{ p.tag }}</span>
-    <span class="prop__name">{{ p.name }}</span>
+    <span class="tag {{ p.tag_class }}">{{ p.category }}</span>
+    <span class="prop__domain">{{ p.domain }}</span>
   </div>
+  <h3 class="prop__name">{{ p.name }}</h3>
   <p class="prop__desc">{{ p.description }}</p>
   <div class="prop__links">
     {% for link in p.links %}
-      <a href="{{ link.url }}">{{ link.label }}</a>
+      <a href="{{ link.url }}" target="_blank" rel="noopener">{{ link.label }} &nearr;</a>
     {% endfor %}
   </div>
 </article>

@@ -1,4 +1,4 @@
-// Mobile drawer
+// Mobile navigation drawer
 const openMobile = document.getElementById('openMobile');
 const mobileNav = document.getElementById('mobileNav');
 
@@ -9,113 +9,108 @@ openMobile?.addEventListener('click', () => {
 });
 
 mobileNav?.addEventListener('click', (e) => {
-  const a = e.target.closest('a');
-  if (!a) return;
+  if (!e.target.closest('a')) return;
   openMobile?.setAttribute('aria-expanded', 'false');
   if (mobileNav) mobileNav.style.display = 'none';
 });
 
-// Smooth scroll for same-page anchors
-document.querySelectorAll('a[href^="#"]').forEach(a => {
-  a.addEventListener('click', (e) => {
-    const href = a.getAttribute('href');
-    if (!href || href === '#') return;
-    const el = document.querySelector(href);
-    if (!el) return;
-    e.preventDefault();
-    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  });
-});
-
-// ===== Studio OS filtering (FIXED) =====
+// Property directory filtering & live search
 const grid = document.getElementById('propertyGrid');
 const propSearch = document.getElementById('propSearch');
 const clearBtn = document.getElementById('clearFilters');
+const filterStatus = document.getElementById('filterStatus');
 const chips = Array.from(document.querySelectorAll('.osChip'));
 const routes = Array.from(document.querySelectorAll('.route'));
 
-function norm(s){ return (s || '').toLowerCase().trim(); }
-function cards(){ return Array.from(grid?.querySelectorAll('.prop') || []); }
+function norm(s) {
+  return (s || '').toLowerCase().trim();
+}
 
-// Map OS chips to property "type" (based on the tag on each property card)
-const chipToTags = {
-  all: [],
-  publishing: ['studio', 'digest'],       // editorial + studio layer
-  research: ['research'],                  // research properties
-  'open-source': ['open source'],          // awesome lists etc
-  infrastructure: ['tech'],                // platform / infra angle
-  systems: ['studio', 'tech', 'research'], // systems thinking spans these
-};
+function getCards() {
+  return Array.from(grid?.querySelectorAll('.prop') || []);
+}
 
-let activeChip = 'all';
+let activeFilter = 'all';
 let query = '';
 
-function setActiveChip(name){
-  activeChip = name || 'all';
-  chips.forEach(b => b.classList.toggle('isActive', b.dataset.filter === activeChip));
+function setActiveFilter(filterName) {
+  activeFilter = norm(filterName) || 'all';
+  chips.forEach((btn) => {
+    btn.classList.toggle('isActive', norm(btn.dataset.filter) === activeFilter);
+  });
 }
 
-function matchesChip(card){
-  const needed = chipToTags[activeChip] || [];
-  if (!needed.length) return true;
-  const tag = norm(card.dataset.tag || '');
-  return needed.includes(tag);
+function matchesFilter(card) {
+  if (activeFilter === 'all') return true;
+  const cats = (card.dataset.categories || '').split(',').map(norm);
+  return cats.includes(activeFilter);
 }
 
-function matchesQuery(card){
+function matchesQuery(card) {
   const q = norm(query);
   if (!q) return true;
-  // Search across name, tag, description, and links text
-  const hay = [
+  const haystack = [
     card.dataset.name,
-    card.dataset.tag,
+    card.dataset.domain,
+    card.dataset.category,
     card.dataset.desc,
-    card.innerText
-  ].map(norm).join(' ');
-  return hay.includes(q);
+    card.innerText,
+  ]
+    .map(norm)
+    .join(' ');
+  return haystack.includes(q);
 }
 
-function apply(){
-  const list = cards();
-  list.forEach(card => {
-    const show = matchesChip(card) && matchesQuery(card);
+function applyFilters() {
+  const cards = getCards();
+  let visibleCount = 0;
+
+  cards.forEach((card) => {
+    const show = matchesFilter(card) && matchesQuery(card);
     card.style.display = show ? '' : 'none';
+    if (show) visibleCount += 1;
   });
+
+  if (filterStatus) {
+    if (activeFilter === 'all' && !norm(query)) {
+      filterStatus.textContent = `Showing all ${cards.length} properties`;
+    } else {
+      filterStatus.textContent = `Showing ${visibleCount} of ${cards.length} properties`;
+    }
+  }
 }
 
-// Chip click
-chips.forEach(btn => {
+chips.forEach((btn) => {
   btn.addEventListener('click', () => {
-    setActiveChip(btn.dataset.filter || 'all');
-    apply();
+    setActiveFilter(btn.dataset.filter || 'all');
+    applyFilters();
   });
 });
 
-// Search input
 propSearch?.addEventListener('input', (e) => {
   query = e.target.value || '';
-  apply();
+  applyFilters();
 });
 
-// Clear
 clearBtn?.addEventListener('click', () => {
   query = '';
   if (propSearch) propSearch.value = '';
-  setActiveChip('all');
-  apply();
+  setActiveFilter('all');
+  applyFilters();
 });
 
-// Quick routing sets the search box value (works like a command palette-lite)
-routes.forEach(r => {
-  r.addEventListener('click', () => {
-    const val = r.dataset.route || '';
-    if (!propSearch) return;
-    propSearch.value = val;
-    query = val;
-    apply();
+routes.forEach((routeBtn) => {
+  routeBtn.addEventListener('click', () => {
+    const targetFilter = routeBtn.dataset.filter || 'all';
+    query = '';
+    if (propSearch) propSearch.value = '';
+    setActiveFilter(targetFilter);
+    applyFilters();
+    document.getElementById('properties')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   });
 });
 
-// Init
-if (chips.length) setActiveChip('all');
-apply();
+if (chips.length) {
+  setActiveFilter('all');
+}
+applyFilters();

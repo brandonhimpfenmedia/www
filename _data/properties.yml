@@ -1,77 +1,118 @@
-- name: SoloTraveler
-  tag: Travel
+- name: SoloTraveler.org
+  domain: solotraveler.org
+  category: Travel
+  categories:
+    - travel
+    - datasets
   tag_class: tag--sky
   theme: prop--solo
-  description: Practical guidance and resources for independent travelers.
+  description: Independent travel publication, destination guides, and structured aviation and travel datasets for solo travelers.
   links:
-    - label: Visit
-      url: https://www.solotraveler.org
-    - label: Start here
-      url: https://www.solotraveler.org
-    - label: Tools
-      url: https://www.solotraveler.org
+    - label: Publication
+      url: https://solotraveler.org
+    - label: Travel Guides
+      url: https://solotraveler.org/travel-guides/
+    - label: Datasets
+      url: https://solotraveler.org/datasets/
 
-- name: Bold Outlook
-  tag: Tech
-  tag_class: tag--indigo
-  theme: prop--bold
-  description: Platforms, security, AI, and digital infrastructure with tradeoffs explained.
-  links:
-    - label: Visit
-      url: https://www.boldoutlook.com
-    - label: Essays
-      url: https://www.boldoutlook.com
-    - label: Projects
-      url: https://www.boldoutlook.com
-
-- name: Awesome Lists
-  tag: Open source
-  tag_class: tag--mint
-  theme: prop--awesome
-  description: Curated resources built to behave like reference shelves, not link dumps.
-  links:
-    - label: Browse
-      url: https://www.awesomelists.io
-    - label: Manifesto
-      url: https://www.awesomelists.io
-    - label: Contribute
-      url: https://www.awesomelists.io
-
-- name: Brandon Travel
-  tag: Research
+- name: Travel Bloggers Network
+  domain: travelbloggers.net
+  category: Creator Media
+  categories:
+    - travel
+    - creator
   tag_class: tag--amber
   theme: prop--travel
-  description: "Travel intelligence: pricing, logistics, risk, and decision frameworks."
+  description: Editorial analysis, industry playbooks, and community publishing for travel writers and digital creators.
   links:
-    - label: Visit
-      url: https://www.brandontravel.com
-    - label: Research
-      url: https://www.brandontravel.com
-    - label: Datasets
-      url: https://www.brandontravel.com
+    - label: Network
+      url: https://travelbloggers.net
+    - label: Community
+      url: https://www.facebook.com/groups/travelbloggersnetwork
 
-- name: himpfen.com
-  tag: Studio
+- name: Bold Outlook
+  domain: boldoutlook.com
+  category: Tech & Policy
+  categories:
+    - tech
+    - digests
+  tag_class: tag--indigo
+  theme: prop--bold
+  description: Independent analysis covering technology shifts, artificial intelligence, digital infrastructure, and systems thinking.
+  links:
+    - label: Publication
+      url: https://boldoutlook.com
+    - label: Community
+      url: https://www.facebook.com/boldoutlook
+
+- name: Office AI Playbook
+  domain: officeaiplaybook.com
+  category: Guides
+  categories:
+    - tech
+    - guides
+  tag_class: tag--mint
+  theme: prop--awesome
+  description: Practical AI workflows, operational playbooks, and structured implementation guides for knowledge workers.
+  links:
+    - label: Playbook
+      url: https://officeaiplaybook.com
+    - label: Calm Prompts
+      url: https://calmprompts.com
+
+- name: Calm Prompts
+  domain: calmprompts.com
+  category: Reference
+  categories:
+    - tech
+    - guides
+  tag_class: tag--emerald
+  theme: prop--calm
+  description: Curated, reusable prompt templates designed for clarity, repeatable outputs, and everyday editorial or analytical tasks.
+  links:
+    - label: Library
+      url: https://calmprompts.com
+
+- name: BrandonHimpfen.com
+  domain: brandonhimpfen.com
+  category: Essays & Index
+  categories:
+    - essays
+    - digests
   tag_class: tag--red
   theme: prop--studio
-  description: Long-term thinking and systems analysis with practical, grounded writing.
+  description: Personal index, analytical essays, research notes, and weekly dispatches across technology, travel, and independent work.
   links:
-    - label: Read
-      url: https://www.himpfen.com
-    - label: Topics
-      url: https://www.himpfen.com
-    - label: About
-      url: https://www.himpfen.com
+    - label: Site
+      url: https://brandonhimpfen.com
+    - label: Research
+      url: https://brandonhimpfen.com/research/
+    - label: Newsletters
+      url: https://brandonhimpfen.com/newsletters/
 
 - name: This Week In
-  tag: Digest
+  domain: thisweekin.io
+  category: Digests
+  categories:
+    - digests
   tag_class: tag--slate
   theme: prop--digest
-  description: Editorial digests with context. Curated, not churned.
+  description: Curated weekly editorial digests distilling signal across technology, travel, and open ecosystems without daily noise.
   links:
-    - label: Subscribe
+    - label: Digests
       url: https://thisweekin.io
-    - label: Archive
-      url: https://thisweekin.io
-    - label: Topics
-      url: https://thisweekin.io
+
+- name: Awesome Lists
+  domain: awesomelists.io
+  category: Reference
+  categories:
+    - datasets
+    - guides
+  tag_class: tag--teal
+  theme: prop--awesome
+  description: Structured open-source reference shelves spanning industries, programming ecosystems, AI, and country travel guides.
+  links:
+    - label: Directory
+      url: https://www.awesomelists.io
+    - label: GitHub
+      url: https://github.com/brandonhimpfen

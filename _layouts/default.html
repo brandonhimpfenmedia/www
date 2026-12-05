@@ -1,12 +1,15 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+<head>
   {% include head.html %}
-  <body>
-    {% include header.html %}
-    <main id="main">
-      {{ content }}
-    </main>
-    {% include footer.html %}
-    <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
-  </body>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  {% include header.html %}
+  <main id="main">
+    {{ content }}
+  </main>
+  {% include footer.html %}
+  <script defer src="{{ '/assets/js/main.js' | relative_url }}"></script>
+</body>
 </html>

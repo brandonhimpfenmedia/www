@@ -1,24 +1,17 @@
-# Brandon Himpfen Media (Jekyll)
+# Brandon Himpfen Media (`brandonhimpfenmedia.com`)
 
-A platform-first studio homepage + blog designed to run on GitHub Pages.
+Editorial studio and digital publishing network under **Himpfen** (`himpfen.com`), organizing reader-facing publications, reference datasets, newsletters, and creator communities.
 
-## Local development
+## Structure
 
-1. Install Ruby + Bundler
-2. Run:
-   - `bundle install`
-   - `bundle exec jekyll serve`
-3. Open http://localhost:4000
+- `_data/properties.yml` — Canonical directory of active media properties, categories, status tags, and direct links.
+- `_posts/` — Studio dispatches, network releases, and editorial updates.
+- `about.md` — Editorial standards, audience separation principles, and parent ecosystem context.
+- `contact.md` — Editorial inquiries, sponsorships, and syndication routing.
 
-## Deploy on GitHub Pages
+## Local Development
 
-1. Push this repo to GitHub
-2. Go to **Settings → Pages**
-3. Choose:
-   - Source: **Deploy from a branch**
-   - Branch: `main` (or `master`)
-   - Folder: `/ (root)`
-
-## Digital properties
-
-Update `_data/properties.yml` to change the cards on the homepage.
+```bash
+bundle install
+bundle exec jekyll serve
+```

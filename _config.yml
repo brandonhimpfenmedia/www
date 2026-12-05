@@ -1,8 +1,22 @@
 title: Brandon Himpfen Media
-description: Independent studio for publishing systems and durable artifacts.
-url: "https://www.brandonhimpfenmedia.com"
-baseurl: "" # if project site, set to "/repo-name"
+description: Independent editorial studio for niche publications, structured datasets, newsletters, and durable digital media.
+url: "https://brandonhimpfenmedia.com"
+baseurl: ""
+lang: en
 timezone: America/Toronto
+
+author:
+  name: Brandon Himpfen Media
+  url: https://brandonhimpfenmedia.com
+
+social:
+  name: Brandon Himpfen Media
+  links:
+    - https://himpfen.com
+    - https://brandonhimpfen.com
+    - https://solotraveler.org
+    - https://boldoutlook.com
+    - https://travelbloggers.net
 
 permalink: /updates/:title/
 
@@ -11,8 +25,13 @@ markdown: kramdown
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/img/social-card.png
   - scope:
       path: ""
       type: "posts"
@@ -27,9 +46,20 @@ defaults:
       layout: page
 
 nav:
-  - title: Digital properties
+  - title: Properties
     url: /#properties
+  - title: Standards
+    url: /#standards
   - title: Updates
     url: /updates/
   - title: About
     url: /about/
+  - title: Contact
+    url: /contact/
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

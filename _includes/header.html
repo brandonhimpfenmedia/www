@@ -4,19 +4,19 @@
       <span class="brand__mark" aria-hidden="true">{% include brand-mark.svg %}</span>
       <span class="brand__text">
         <span class="brand__name">{{ site.title }}</span>
-        <span class="brand__tag">Independent studio for publishing systems and durable artifacts</span>
+        <span class="brand__tag">Editorial Media Division &middot; Himpfen</span>
       </span>
     </a>
 
-    <nav class="nav" aria-label="Primary">
+    <nav class="nav" aria-label="Primary navigation">
       {% for item in site.nav %}
         <a class="nav__link" href="{{ item.url | relative_url }}">{{ item.title }}</a>
       {% endfor %}
     </nav>
 
     <div class="actions">
-      <a class="cta" href="{{ '/#newsletter' | relative_url }}">Get the roundup</a>
-      <button class="hamburger" id="openMobile" aria-label="Open menu" aria-expanded="false">
+      <a class="cta" href="{{ '/#newsletter' | relative_url }}">Dispatches</a>
+      <button class="hamburger" id="openMobile" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -26,6 +26,6 @@
     {% for item in site.nav %}
       <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
     {% endfor %}
-    <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    <a href="{{ '/#newsletter' | relative_url }}">Dispatches</a>
   </div>
 </header>

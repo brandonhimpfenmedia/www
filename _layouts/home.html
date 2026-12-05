@@ -2,112 +2,172 @@
 layout: default
 ---
 
-<section class="heroOS heroOS--full" id="top">
+<section class="heroOS" id="top">
+  <div class="heroOS__bg" aria-hidden="true">
+    <div class="gridVeil"></div>
+    <div class="wash w1"></div>
+    <div class="wash w2"></div>
+  </div>
+
   <div class="wrap heroOS__in">
-    <div class="heroOS__bg" aria-hidden="true">
-      <div class="gridVeil"></div>
-      <div class="wash w1"></div>
-      <div class="wash w2"></div>
+    <div class="heroOS__grid">
+      <div class="heroOS__content">
+        <p class="eyebrow">
+          <span class="eyebrow__dot"></span>
+          <span>Brandon Himpfen Media &middot; Editorial Division</span>
+        </p>
+
+        <h1 class="heroOS__h1">An editorial studio building <em>durable publications</em> and reference properties.</h1>
+
+        <p class="heroOS__sub">
+          Brandon Himpfen Media organizes reader-facing websites, structured travel datasets, newsletters, and practical guides. Each property serves a distinct audience with its own editorial cadence while sharing infrastructure and quality standards underneath.
+        </p>
+
+        <div class="heroOS__cta">
+          <a class="btn btn--primary" href="#properties">
+            Browse properties <span class="arrow" aria-hidden="true">&rarr;</span>
+          </a>
+          <a class="btn btn--ghost" href="{{ '/about/' | relative_url }}">
+            Editorial mandate
+          </a>
+        </div>
+      </div>
+
+      <aside class="studioCard" aria-label="Network snapshot">
+        <div class="studioCard__top">
+          <span>NETWORK LEDGER</span>
+          <span>{{ site.data.properties | size }} ACTIVE PROPERTIES</span>
+        </div>
+        <div class="studioCard__metrics">
+          <div class="metric">
+            <span class="metric__val">Travel &amp; Data</span>
+            <span class="metric__lbl">Destination guides, aviation &amp; country datasets</span>
+          </div>
+          <div class="metric">
+            <span class="metric__val">Tech &amp; AI</span>
+            <span class="metric__lbl">Systems analysis, playbooks &amp; prompt libraries</span>
+          </div>
+          <div class="metric">
+            <span class="metric__val">Curated Digests</span>
+            <span class="metric__lbl">Weekly dispatches &amp; structured reference shelves</span>
+          </div>
+        </div>
+        <div class="studioCard__foot">
+          <span>Parent umbrella: <a href="https://himpfen.com" target="_blank" rel="noopener">himpfen.com &nearr;</a></span>
+        </div>
+      </aside>
     </div>
 
-    <div class="heroOS__content">
-      <p class="eyebrow">Independent publishing infrastructure</p>
-
-      <h1 class="heroOS__h1">A studio that builds durable digital properties.</h1>
-
-      <p class="heroOS__sub">
-        Brandon Himpfen Media is a network of focused platforms. Each property serves a distinct audience.
-        Shared standards keep the ecosystem coherent so the work compounds over time.
-      </p>
-
-      <div class="heroOS__cta">
-        <a class="btn btn--primary" href="#properties">
-          Explore the network <span class="arrow" aria-hidden="true">→</span>
-        </a>
-        <a class="btn btn--ghost" href="{{ '/updates/' | relative_url }}">
-          Latest updates
-        </a>
-      </div>
-
-      <div class="osBar" role="navigation" aria-label="Studio operating system">
-        <button class="osChip isActive" data-filter="all" type="button">All</button>
-        <button class="osChip" data-filter="publishing" type="button">Publishing</button>
-        <button class="osChip" data-filter="research" type="button">Research</button>
-        <button class="osChip" data-filter="open-source" type="button">Open source</button>
-        <button class="osChip" data-filter="infrastructure" type="button">Infrastructure</button>
-        <button class="osChip" data-filter="systems" type="button">Systems</button>
-      </div>
-
-      <div class="routeRow" aria-label="Quick routing">
-        <a class="route" href="#properties" data-route="Studio">
-          <span class="route__dot dot--studio"></span>
-          <span class="route__label">Studio</span>
-          <span class="route__hint">Principles and essays</span>
-        </a>
-        <a class="route" href="#properties" data-route="Travel">
-          <span class="route__dot dot--travel"></span>
-          <span class="route__label">Travel</span>
-          <span class="route__hint">SoloTraveler + Brandon Travel</span>
-        </a>
-        <a class="route" href="#properties" data-route="Tech">
-          <span class="route__dot dot--tech"></span>
-          <span class="route__label">Tech</span>
-          <span class="route__hint">Bold Outlook</span>
-        </a>
-        <a class="route" href="#properties" data-route="Open source">
-          <span class="route__dot dot--oss"></span>
-          <span class="route__label">Open source</span>
-          <span class="route__hint">Awesome Lists</span>
-        </a>
-      </div>
+    <div class="routeRow" aria-label="Quick category routing">
+      <button class="route" type="button" data-filter="travel">
+        <span class="route__dot dot--travel"></span>
+        <span class="route__label">Travel &amp; Datasets</span>
+        <span class="route__hint">SoloTraveler.org, Travel Bloggers Network</span>
+      </button>
+      <button class="route" type="button" data-filter="tech">
+        <span class="route__dot dot--tech"></span>
+        <span class="route__label">Tech &amp; AI Playbooks</span>
+        <span class="route__hint">Bold Outlook, Office AI Playbook, Calm Prompts</span>
+      </button>
+      <button class="route" type="button" data-filter="guides">
+        <span class="route__dot dot--oss"></span>
+        <span class="route__label">Reference &amp; Lists</span>
+        <span class="route__hint">Awesome Lists, Calm Prompts</span>
+      </button>
+      <button class="route" type="button" data-filter="digests">
+        <span class="route__dot dot--studio"></span>
+        <span class="route__label">Essays &amp; Digests</span>
+        <span class="route__hint">BrandonHimpfen.com, This Week In</span>
+      </button>
     </div>
   </div>
 </section>
 
-<section class="section section--tight" id="properties">
+<section class="section" id="properties">
   <div class="wrap">
-    <div class="sectionHead sectionHead--stack">
+    <div class="sectionHead">
       <div>
+        <p class="sectionKicker">01 / Portfolio Directory</p>
         <h2>Digital properties</h2>
         <p>
-          Each property is distinct. The studio layer provides shared standards, structure, and credibility signals.
+          Focused publications and reference libraries built for long-term utility rather than algorithmic churn.
         </p>
       </div>
 
-      <div class="propertyTools" aria-label="Property tools">
+      <div class="propertyTools" aria-label="Property filter and search">
         <label class="sr" for="propSearch">Search properties</label>
-        <input id="propSearch" class="input" type="search" placeholder="Search properties…" />
-        <button class="btn btn--ghost btn--small" id="clearFilters" type="button">Clear</button>
+        <input id="propSearch" class="input" type="search" placeholder="Search name, domain, or topic..." />
+        <button class="btn btn--ghost btn--small" id="clearFilters" type="button">Reset</button>
       </div>
     </div>
 
-    <div class="props props--os" id="propertyGrid">
+    <div class="osBar" role="toolbar" aria-label="Filter properties by vertical">
+      <button class="osChip isActive" data-filter="all" type="button">All ({{ site.data.properties | size }})</button>
+      <button class="osChip" data-filter="travel" type="button">Travel</button>
+      <button class="osChip" data-filter="tech" type="button">Tech &amp; AI</button>
+      <button class="osChip" data-filter="datasets" type="button">Datasets &amp; Reference</button>
+      <button class="osChip" data-filter="guides" type="button">Guides &amp; Playbooks</button>
+      <button class="osChip" data-filter="digests" type="button">Essays &amp; Digests</button>
+    </div>
+
+    <p class="filterStatus" id="filterStatus" aria-live="polite"></p>
+
+    <div class="props" id="propertyGrid">
       {% for p in site.data.properties %}
         {% include property-card.html p=p %}
       {% endfor %}
     </div>
-
-    <!--<div class="routingNote">
-      <span class="tag tag--paper">Routing</span>
-      <p>
-        This homepage is an index. The properties are the product. Updates exist to show what changed.
-      </p>
-    </div>-->
   </div>
 </section>
 
-<section class="section section--soft" id="updates">
+<section class="section section--soft" id="standards">
   <div class="wrap">
-    <div class="sectionHead sectionHead--stack">
+    <div class="sectionHead">
       <div>
-        <h2>Updates</h2>
-        <p>Recent work across the network.</p>
+        <p class="sectionKicker">02 / Editorial Operating Model</p>
+        <h2>Built like reference shelves, not content farms.</h2>
+        <p>Every property in the network follows four operating commitments.</p>
       </div>
-      <a class="btn btn--ghost btn--small" href="{{ '/updates/' | relative_url }}">View all</a>
+    </div>
+
+    <div class="standardsGrid">
+      <article class="standardCard">
+        <span class="standardCard__num">01</span>
+        <h3>Distinct audiences, clear mandates</h3>
+        <p>A solo travel dataset and an AI workflow guide deserve separate domains, voices, and navigation—never a generic catch-all portal.</p>
+      </article>
+      <article class="standardCard">
+        <span class="standardCard__num">02</span>
+        <h3>Structured utility over filler</h3>
+        <p>Publications pair evergreen editorial writing with verifiable datasets, checklists, glossaries, and curated directories readers return to.</p>
+      </article>
+      <article class="standardCard">
+        <span class="standardCard__num">03</span>
+        <h3>Transparent commercial boundaries</h3>
+        <p>Sponsorships, affiliate relationships, and referral programs are clearly disclosed and isolated from editorial independence.</p>
+      </article>
+      <article class="standardCard">
+        <span class="standardCard__num">04</span>
+        <h3>Lightweight static publishing</h3>
+        <p>Fast pages, clean markup, RSS feeds, and shared infrastructure keep maintenance low so properties compound over years.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="updates">
+  <div class="wrap">
+    <div class="sectionHead">
+      <div>
+        <p class="sectionKicker">03 / Dispatches</p>
+        <h2>Updates &amp; releases</h2>
+        <p>Recent launches, structural changes, and notes across the media network.</p>
+      </div>
+      <a class="btn btn--ghost btn--small" href="{{ '/updates/' | relative_url }}">All updates &rarr;</a>
     </div>
 
     <div class="updates updates--list">
-      {% assign recent_posts = site.posts | where: "show_in_updates", true | slice: 0, 6 %}
+      {% assign recent_posts = site.posts | where: "show_in_updates", true | slice: 0, 4 %}
       {% for post in recent_posts %}
         {% include post-card.html post=post %}
       {% endfor %}
@@ -118,13 +178,18 @@ layout: default
 <section class="newsletter" id="newsletter">
   <div class="wrap newsletter__in">
     <div class="newsletter__copy">
-      <h2>Get the roundup</h2>
-      <p>One email summarizing what shipped across the studio. Essays, tools, and meaningful updates.</p>
+      <p class="sectionKicker mb-1">Studio Dispatch</p>
+      <h2>Follow new releases across the network</h2>
+      <p>Periodic notes when new datasets, guides, or publications ship—or subscribe directly via <a class="inline" href="{{ '/feed.xml' | relative_url }}">RSS</a>.</p>
     </div>
 
-    <form class="newsletter__form" onsubmit="return false" aria-label="Newsletter signup">
-      <input type="email" placeholder="you@example.com" required />
-      <button class="btn btn--primary" type="submit">Subscribe</button>
-    </form>
+    <div class="newsletter__actions">
+      <a class="btn btn--primary" href="https://brandonhimpfen.com/newsletters/" target="_blank" rel="noopener">
+        Explore newsletters &nearr;
+      </a>
+      <a class="btn btn--ghost" href="{{ '/contact/' | relative_url }}">
+        Sponsorship &amp; media inquiries
+      </a>
+    </div>
   </div>
 </section>

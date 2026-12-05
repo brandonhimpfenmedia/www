@@ -1,13 +1,37 @@
 <footer class="foot">
-  <div class="wrap foot__in">
-    <div class="foot__left">
-      <div class="foot__name">{{ site.title }}</div>
-      <div class="foot__sub">Independent publishing • Tools • Open systems</div>
+  <div class="wrap">
+    <div class="foot__grid">
+      <div class="foot__brand">
+        <div class="foot__name">{{ site.title }}</div>
+        <p class="foot__desc">
+          The editorial and audience-facing division of <a href="https://himpfen.com" target="_blank" rel="noopener">Himpfen</a>—organizing niche publications, structured travel datasets, newsletters, and practical reference guides.
+        </p>
+      </div>
+
+      <div>
+        <div class="foot__heading">Network</div>
+        <ul class="foot__list">
+          <li><a href="{{ '/#properties' | relative_url }}">Properties Directory</a></li>
+          <li><a href="{{ '/#standards' | relative_url }}">Editorial Standards</a></li>
+          <li><a href="{{ '/updates/' | relative_url }}">Updates &amp; Releases</a></li>
+          <li><a href="{{ '/feed.xml' | relative_url }}">RSS Feed</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="foot__heading">Studio</div>
+        <ul class="foot__list">
+          <li><a href="{{ '/about/' | relative_url }}">About the Division</a></li>
+          <li><a href="{{ '/contact/' | relative_url }}">Editorial &amp; Sponsorships</a></li>
+          <li><a href="https://himpfen.com" target="_blank" rel="noopener">Himpfen Umbrella &nearr;</a></li>
+          <li><a href="https://brandonhimpfen.com" target="_blank" rel="noopener">BrandonHimpfen.com &nearr;</a></li>
+        </ul>
+      </div>
     </div>
-    <div class="foot__right">
-      <a href="{{ '/#properties' | relative_url }}">Digital properties</a>
-      <a href="{{ '/updates/' | relative_url }}">Updates</a>
-      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+
+    <div class="foot__bottom">
+      <span>&copy; {{ site.time | date: "%Y" }} Brandon Himpfen Media. A division of Himpfen.</span>
+      <span>Toronto, Canada &middot; Publications &middot; Datasets &middot; Newsletters</span>
     </div>
   </div>
 </footer>
